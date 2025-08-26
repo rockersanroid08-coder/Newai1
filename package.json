@@ -1,0 +1,9 @@
+{
+  "name": "blogger-openai-proxy-vercel",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
